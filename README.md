@@ -35,7 +35,12 @@ This project recreates the classic Dinosaur Runner game on a small LCD display. 
 
 ## 📸 Project Demonstration
 
-Add your project photographs here.
+<img width="1280" height="960" alt="dino1" src="https://github.com/user-attachments/assets/424f0030-ab67-4077-83e4-8112d54d1633" />
+<img width="1280" height="960" alt="dino3" src="https://github.com/user-attachments/assets/ee2dee84-dc1c-4f5e-a9ac-733741ca9dd4" />
+<img width="1280" height="960" alt="dino2" src="https://github.com/user-attachments/assets/d0f9307b-903f-44f4-98ea-0b0b8547233a" />
+
+
+
 
 ## 📂 Project Files
 
